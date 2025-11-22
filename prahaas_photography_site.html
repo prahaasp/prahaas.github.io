@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prahaas Pedireddy Photography</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #0f0f0f;
+      color: #ffffff;
+    }
+    header {
+      padding: 30px;
+      text-align: center;
+      font-size: 36px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      background: #000000;
+      border-bottom: 1px solid #333;
+    }
+    nav {
+      text-align: center;
+      margin: 20px 0;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-size: 18px;
+      opacity: 0.8;
+    }
+    nav a:hover {
+      opacity: 1;
+    }
+    .section {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 20px;
+      line-height: 1.7;
+    }
+    h2 {
+      border-bottom: 1px solid #444;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+      font-size: 28px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      object-fit: cover;
+      border: 1px solid #333;
+    }
+    .contact-box {
+      background: #111;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #333;
+      font-size: 18px;
+    }
+    footer {
+      margin-top: 60px;
+      padding: 20px;
+      text-align: center;
+      opacity: 0.6;
+      font-size: 14px;
+    }
+    /* Animations */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 1s ease forwards;
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    header, nav, .section, footer { opacity: 0; animation: fadeInUp 1s ease forwards; }
+    header { animation-delay: 0.1s; }
+    nav { animation-delay: 0.3s; }
+    #portfolio { animation-delay: 0.5s; }
+    #about { animation-delay: 0.7s; }
+    #contact { animation-delay: 0.9s; }
+</style>
+</head>
+<body>
+  <header>Prahaas Pedireddy Photography</header>
+
+  <nav>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="section fade-in" id="portfolio">
+    <h2>Portfolio</h2>
+    <p>Sample images will appear here. Replace these with your real photos when uploading.</p>
+    <div class="gallery">
+      <img src="https://via.placeholder.com/400x500" />
+      <img src="https://via.placeholder.com/400x500" />
+      <img src="https://via.placeholder.com/400x500" />
+      <img src="https://via.placeholder.com/400x500" />
+    </div>
+  </div>
+
+  <div class="section fade-in" id="about">
+    <h2>About Me</h2>
+    <p>
+      Photographer based in Dallas, Texas. I am very flexible — just DM and we can sort things out.
+    </p>
+    <p>
+      I can shoot any event and always bring a creative, polished, and professional approach to every project.
+    </p>
+  </div>
+
+  <div class="section fade-in" id="contact">
+    <h2>Contact</h2>
+    <div class="contact-box">
+      <p><strong>Email:</strong> prahaaspf@gmail.com</p>
+      <p><strong>Instagram:</strong> @by.prahaas</p>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Prahaas Pedireddy Photography
+  </footer>
+</body>
+</html>
